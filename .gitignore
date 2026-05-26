@@ -1,0 +1,24 @@
+# Keil MDK generated files
+DebugConfig/
+Listings/
+Objects/
+RTE/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.o
+*.d
+*.crf
+*.dep
+*.hex
+*.htm
+*.map
+*.lnk
+*.sct
+
+# Temp files
+~$*
+
+# Node.js (doc generator)
+node_modules/
+gen_doc.js
