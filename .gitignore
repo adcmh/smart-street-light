@@ -22,3 +22,10 @@ RTE/
 # Node.js (doc generator)
 node_modules/
 gen_doc.js
+
+# 文档生成残留
+package.json
+package-lock.json
+gen_report.js
+*.pptx
+*.rar
